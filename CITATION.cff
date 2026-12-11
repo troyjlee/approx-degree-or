@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it using this metadata and the release or commit used."
+title: "The approximate degree of OR in Lean"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Lee
+    given-names: Troy
+    orcid: "https://orcid.org/0000-0001-6912-2338"
+    affiliation: "University of Technology Sydney"
+license: Apache-2.0
+repository-code: "https://github.com/troyjlee/approx-degree-or"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalized mathematics
+  - approximate degree
+  - polynomial approximation
+  - Chebyshev polynomials
+abstract: >-
+  A Lean 4 and Mathlib formalization of results on the polynomial
+  approximation of the OR function: the Ω(√n) lower bound on its approximate
+  degree with an explicit constant, the discrete alternation theorem, and the
+  optimal uniform approximations of OR obtained by rounding the extrema of
+  Chebyshev polynomials. These include certified optimal rounding when
+  n − 1 ≥ 3.9 d², every degree d ≤ 6, the separated regime, a
+  counterexample to nearest rounding at (n, d) = (90, 5), and an exact
+  algorithm for the optimal approximation. It accompanies a manuscript in
+  preparation.
+references:
+  - type: unpublished
+    title: "Some rounding of the Chebyshev extrema gives the optimal polynomial approximation of OR"
+    authors:
+      - family-names: Lee
+        given-names: Troy
+    notes: "Manuscript in preparation."

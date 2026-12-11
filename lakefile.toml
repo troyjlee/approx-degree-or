@@ -1,0 +1,30 @@
+name = "ApproxDegOr"
+version = "0.1.0"
+description = "The approximate degree of OR and its optimal polynomial approximations"
+license = "Apache-2.0"
+homepage = "https://github.com/troyjlee/approx-degree-or"
+keywords = ["approximate-degree", "polynomial-approximation", "chebyshev", "formalization", "mathlib"]
+defaultTargets = ["ApproxDegOr", "ApproxDegOrChecks"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.32.0"
+
+[[require]]
+name = "fixed-point-theorems"
+git = "https://github.com/harfe/fixed-point-theorems-lean4.git"
+rev = "6839b05aad04d5a10a8062d9e8b2ee3c4abd92f7"
+
+[[lean_lib]]
+name = "ApproxDegOr"
+
+[[lean_lib]]
+name = "ApproxDegOrChecks"
+globs = ["ApproxDegOrChecks.*"]
