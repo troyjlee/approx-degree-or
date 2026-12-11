@@ -1,5 +1,7 @@
 # The approximate degree of OR in Lean
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25090902.svg)](https://doi.org/10.5281/zenodo.25090902)
+
 A Lean 4 and Mathlib formalization of results on the polynomial approximation of the OR function. It
 proves the `Ω(√n)` lower bound on the approximate degree of OR with an explicit constant, and it
 describes the optimal uniform approximations of OR exactly: in many regimes they come from rounding
@@ -127,4 +129,6 @@ audited by Codex (OpenAI), between July and December 2026.
 ## License
 
 Apache License 2.0; see [`LICENSE`](LICENSE). To cite the library, use
-[`CITATION.cff`](CITATION.cff).
+[`CITATION.cff`](CITATION.cff). Releases are archived on Zenodo: version 0.1.0 is
+[doi:10.5281/zenodo.25090903](https://doi.org/10.5281/zenodo.25090903), and
+[doi:10.5281/zenodo.25090902](https://doi.org/10.5281/zenodo.25090902) always resolves to the latest version.
