@@ -7,7 +7,9 @@ proves the `Ω(√n)` lower bound on the approximate degree of OR with an explic
 describes the optimal uniform approximations of OR exactly: in many regimes they come from rounding
 the extrema of a Chebyshev polynomial to integers. The library accompanies a manuscript in
 preparation [Lee], whose appendix names the declaration behind each of its numbered statements.
-The Python scripts that check its numerical claims are in [`scripts/`](scripts/).
+The Python scripts that check its numerical claims are in [`scripts/`](scripts/). A reader's guide
+to the Lean statements of the three main theorems of [Lee], with a file that checks them, is in
+[`papers/Lee26-chebyshev-rounding/`](papers/Lee26-chebyshev-rounding/).
 
 The library has no `sorry` and no axioms of its own. Every theorem listed below depends only on
 `propext`, `Classical.choice` and `Quot.sound`, which
