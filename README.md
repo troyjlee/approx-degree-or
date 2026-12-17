@@ -6,7 +6,8 @@ A Lean 4 and Mathlib formalization of results on the polynomial approximation of
 proves the `Ω(√n)` lower bound on the approximate degree of OR with an explicit constant, and it
 describes the optimal uniform approximations of OR exactly: in many regimes they come from rounding
 the extrema of a Chebyshev polynomial to integers. The library accompanies a manuscript in
-preparation [Lee].
+preparation [Lee], whose appendix names the declaration behind each of its numbered statements.
+The Python scripts that check its numerical claims are in [`scripts/`](scripts/).
 
 The library has no `sorry` and no axioms of its own. Every theorem listed below depends only on
 `propext`, `Classical.choice` and `Quot.sound`, which
@@ -76,6 +77,22 @@ minimax error, for example by `#eval ApproxDegOr.Forced.solve 90 5`.
 - `Forced.solve_certificate` proves that the output nodes certify the error.
 - `Forced.changed_iff` identifies which nearest nodes miss contact.
 
+**From the univariate problem to the Boolean cube.** Most of the library works with the univariate
+problem on `{0, …, n}`. The module [`ApproxDegOr/CubeReduction.lean`](ApproxDegOr/CubeReduction.lean)
+transfers its results to polynomials on `{0,1}^n`.
+
+- Symmetrization: the least error of an `n`-variate polynomial of total degree at most `d` on the
+  cube equals the univariate `α_d(OR_n)` (`cubeMinimaxError_eq`, with the two directions
+  `exists_univariate_of_cube` and `exists_cube_of_univariate`). The explicit bounds hold on the cube
+  (`cube_lower_bound_tail`, `cube_lower_bound_constant`, `cube_upper_bound_pm`).
+- Dual polynomials on the cube: every set `P` of `d + 1` integers below `n` gives an explicit
+  function `cubeCert` that is orthogonal to all polynomials of total degree at most `d` and has
+  correlation `2/(1 + B_P)` with `OR_n`, relative to its `ℓ₁` norm (`cubeCert_orth`,
+  `cubeCert_corr`).
+- For `n ≥ 1` and `0 < ε < 1/2`, a dual witness for the `0/1`-valued `ORf` at error `ε` and degree
+  `⌊√((1 − 2ε)/2) · √n⌋` (`exists_dualWitness_OR_sqrt`; see also `dualWitness_of_lower` and
+  `dualWitness_OR_tail`).
+
 **The critical scaling limit.** The namespace `ApproxDegOr.Scaling` contains the limit of the
 optimal error along critical degree sequences and the results that follow from it. The module
 docstring of [`ApproxDegOr/Scaling.lean`](ApproxDegOr/Scaling.lean) lists the statements.
@@ -116,15 +133,22 @@ lake build
 
 The default build compiles the library and the axiom checks.
 
+## Scripts
+
+The folder [`scripts/`](scripts/) holds the Python scripts cited in [Lee]. They need only Python 3
+and its standard library, and every check marked exact uses rational arithmetic.
+[`scripts/README.md`](scripts/README.md) says what each one checks.
+
 ## How this was built
 
-Troy Lee directed the work. The Lean code was written by Claude (Anthropic) in Claude Code and
-audited by Codex (OpenAI), between July and December 2026.
+Troy Lee directed the work. The Lean code of version 0.1.0 was written by Claude (Anthropic) in
+Claude Code and audited by Codex (OpenAI), between July and December 2026.
+`CubeReduction.lean`, added in version 0.2.0, was written by Claude in Claude Code in December 2026.
 
 ## References
 
-- [Lee] Troy Lee. *Some rounding of the Chebyshev extrema gives the optimal polynomial
-  approximation of OR.* Manuscript in preparation.
+- [Lee] Troy Lee. *Optimal polynomial approximation of OR by rounding Chebyshev extrema.*
+  Manuscript in preparation.
 
 ## License
 

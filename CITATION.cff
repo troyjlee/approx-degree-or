@@ -2,16 +2,16 @@ cff-version: 1.2.0
 message: "If you use this library, please cite it using this metadata and the release or commit used."
 title: "The approximate degree of OR in Lean"
 type: software
-version: 0.1.0
-doi: 10.5281/zenodo.25090903
-date-released: 2026-12-11
+version: 0.2.0
+doi: 10.5281/zenodo.25090902
+date-released: 2026-12-17
 identifiers:
-  - type: doi
-    value: 10.5281/zenodo.25090903
-    description: "Version 0.1.0, archived on Zenodo"
   - type: doi
     value: 10.5281/zenodo.25090902
     description: "Concept DOI: resolves to the latest version"
+  - type: doi
+    value: 10.5281/zenodo.25090903
+    description: "Version 0.1.0, archived on Zenodo"
 authors:
   - family-names: Lee
     given-names: Troy
@@ -34,11 +34,13 @@ abstract: >-
   Chebyshev polynomials. These include certified optimal rounding when
   n − 1 ≥ 3.9 d², every degree d ≤ 6, the separated regime, a
   counterexample to nearest rounding at (n, d) = (90, 5), and an exact
-  algorithm for the optimal approximation. It accompanies a manuscript in
-  preparation.
+  algorithm for the optimal approximation. Version 0.2.0 adds the reduction
+  from polynomials on the Boolean cube to the univariate problem, explicit
+  dual polynomials on the cube, and the Python scripts that check the
+  numerical claims of the accompanying manuscript in preparation.
 references:
   - type: unpublished
-    title: "Some rounding of the Chebyshev extrema gives the optimal polynomial approximation of OR"
+    title: "Optimal polynomial approximation of OR by rounding Chebyshev extrema"
     authors:
       - family-names: Lee
         given-names: Troy

@@ -186,3 +186,47 @@ Each `#guard_msgs` block fails the build unless the theorem depends on exactly t
 /-- info: 'ApproxDegOr.alpha_two_or_ten' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms ApproxDegOr.alpha_two_or_ten
+
+/-- info: 'ApproxDegOr.cubeMinimaxError_eq' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.cubeMinimaxError_eq
+
+/-- info: 'ApproxDegOr.exists_univariate_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.exists_univariate_of_cube
+
+/-- info: 'ApproxDegOr.exists_cube_of_univariate' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.exists_cube_of_univariate
+
+/-- info: 'ApproxDegOr.cube_lower_bound_tail' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.cube_lower_bound_tail
+
+/-- info: 'ApproxDegOr.cube_lower_bound_constant' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.cube_lower_bound_constant
+
+/-- info: 'ApproxDegOr.cube_upper_bound_pm' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.cube_upper_bound_pm
+
+/-- info: 'ApproxDegOr.cubeCert_orth' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.cubeCert_orth
+
+/-- info: 'ApproxDegOr.cubeCert_corr' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.cubeCert_corr
+
+/-- info: 'ApproxDegOr.dualWitness_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.dualWitness_of_lower
+
+/-- info: 'ApproxDegOr.dualWitness_OR_tail' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.dualWitness_OR_tail
+
+/-- info: 'ApproxDegOr.exists_dualWitness_OR_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms ApproxDegOr.exists_dualWitness_OR_sqrt

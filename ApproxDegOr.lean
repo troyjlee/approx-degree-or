@@ -58,3 +58,4 @@ import ApproxDegOr.Rounding.SeparatedExample
 import ApproxDegOr.Rounding.ForcedBits
 import ApproxDegOr.Rounding.NearestFailure
 import ApproxDegOr.Scaling
+import ApproxDegOr.CubeReduction

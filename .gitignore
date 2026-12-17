@@ -1,2 +1,5 @@
 .lake/
 .DS_Store
+__pycache__/
+scripts/or_approx_table.tex
+scripts/or_approx_*.dat
