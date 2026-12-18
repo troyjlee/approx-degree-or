@@ -155,6 +155,7 @@ Claude Code and audited by Codex (OpenAI), between July and December 2026.
 ## License
 
 Apache License 2.0; see [`LICENSE`](LICENSE). To cite the library, use
-[`CITATION.cff`](CITATION.cff). Releases are archived on Zenodo: version 0.1.0 is
+[`CITATION.cff`](CITATION.cff). Releases are archived on Zenodo: version 0.2.0 is
+[doi:10.5281/zenodo.25363824](https://doi.org/10.5281/zenodo.25363824), version 0.1.0 is
 [doi:10.5281/zenodo.25090903](https://doi.org/10.5281/zenodo.25090903), and
 [doi:10.5281/zenodo.25090902](https://doi.org/10.5281/zenodo.25090902) always resolves to the latest version.

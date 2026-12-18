@@ -2,6 +2,8 @@
 
 ## 0.2.0 (2026-12-17)
 
+Archived on Zenodo as [doi:10.5281/zenodo.25363824](https://doi.org/10.5281/zenodo.25363824).
+
 - New module `ApproxDegOr/CubeReduction.lean` (`prop:cube`, `cor:cube-dual` of [Lee]):
   symmetrization from polynomials on `{0,1}^n` to the univariate problem
   (`cubeMinimaxError_eq`), the explicit bounds on the cube, explicit dual polynomials on the
