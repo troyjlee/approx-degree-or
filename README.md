@@ -5,8 +5,8 @@
 A Lean 4 and Mathlib formalization of results on the polynomial approximation of the OR function. It
 proves the `Ω(√n)` lower bound on the approximate degree of OR with an explicit constant, and it
 describes the optimal uniform approximations of OR exactly: in many regimes they come from rounding
-the extrema of a Chebyshev polynomial to integers. The library accompanies a manuscript in
-preparation [Lee], whose appendix names the declaration behind each of its numbered statements.
+the extrema of a Chebyshev polynomial to integers. The library accompanies the paper [Lee], whose
+appendix names the declaration behind each of its numbered statements.
 The Python scripts that check its numerical claims are in [`scripts/`](scripts/). A reader's guide
 to the Lean statements of the three main theorems of [Lee], with a file that checks them, is in
 [`papers/Lee26-chebyshev-rounding/`](papers/Lee26-chebyshev-rounding/).
@@ -105,8 +105,9 @@ docstring of [`ApproxDegOr/Scaling.lean`](ApproxDegOr/Scaling.lean) lists the st
 - Results on univariate values use the `±1`-valued `ORu` on `{0, …, n}`, with
   `g_P = 2/(1 + B_P) · D_P − 1` (`gP`).
 - Ties round as in Mathlib's `round`: half-integers round up.
-- Docstrings refer to statements of [Lee] by the LaTeX labels of its drafts, such as `thm:main`,
-  because its numbering is not final.
+- Docstrings refer to statements of [Lee] by LaTeX labels, such as `thm:main`. Many of these
+  labels come from drafts of [Lee] and are not in version 1; the appendix of version 1 names the
+  declaration behind each of its numbered statements.
 
 ## Not formalized
 
@@ -150,7 +151,7 @@ Claude Code and audited by Codex (OpenAI), between July and December 2026.
 ## References
 
 - [Lee] Troy Lee. *Optimal polynomial approximation of OR by rounding Chebyshev extrema.*
-  Manuscript in preparation.
+  Hexagon 2612.03715v1, 2026, [hexagonmath.org/2612.03715v1](https://hexagonmath.org/2612.03715v1).
 
 ## License
 

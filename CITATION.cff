@@ -40,11 +40,13 @@ abstract: >-
   algorithm for the optimal approximation. Version 0.2.0 adds the reduction
   from polynomials on the Boolean cube to the univariate problem, explicit
   dual polynomials on the cube, and the Python scripts that check the
-  numerical claims of the accompanying manuscript in preparation.
+  numerical claims of the accompanying paper.
 references:
   - type: unpublished
     title: "Optimal polynomial approximation of OR by rounding Chebyshev extrema"
     authors:
       - family-names: Lee
         given-names: Troy
-    notes: "Manuscript in preparation."
+    year: 2026
+    url: "https://hexagonmath.org/2612.03715v1"
+    notes: "Hexagon preprint 2612.03715v1."

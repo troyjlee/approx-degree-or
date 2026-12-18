@@ -1,8 +1,9 @@
 # Rounding Chebyshev extrema in Lean: the headline theorems
 
-**Paper:** Troy Lee, *Optimal polynomial approximation of OR by rounding Chebyshev extrema*,
-manuscript in preparation. Its numbering is not final, so this page also gives each theorem's
-LaTeX label (`thm:main`, …), which the library's docstrings use.
+**Paper:** Troy Lee, [*Optimal polynomial approximation of OR by rounding Chebyshev
+extrema*](https://hexagonmath.org/2612.03715v1), Hexagon 2612.03715v1, 2026 ([PDF](https://hexagonmath.org/pdf/2612.03715v1)). Theorem numbers on this page are
+those of version 1. The page also gives each theorem's LaTeX label (`thm:main`, …), which the
+library's docstrings use.
 
 This page shows the Lean statements of the paper's three main theorems and explains how to
 read them. You do not need to read any Lean proofs. Lean's kernel checks those, so what matters
